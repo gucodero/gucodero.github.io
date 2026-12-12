@@ -1,7 +1,5 @@
 # gucodero.github.io
 
-Sitio publicado de la documentación de los productos de gucodero. Cada producto se publica en su carpeta desde el CI
-de su propio repositorio; no se edita a mano.
-
-- [netman](https://gucodero.github.io/netman/)
-- [Kore](https://gucodero.github.io/kore/)
+Las guías de Kore y netman se mudaron a https://docs.keltam.com, publicadas desde
+[keltam-labs/docs](https://github.com/keltam-labs/docs). Este sitio solo redirige: cualquier ruta, por ejemplo
+`/kore/inicio-rapido/`, lleva a la misma ruta en docs.keltam.com.
